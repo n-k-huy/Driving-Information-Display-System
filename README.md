@@ -99,8 +99,6 @@ Driving-Information-Display-System/
 │
 ├── Common.h/.cpp         # Contains shared helper functions used by the `Car` class, such as displaying menus, controlling speed, checking warning conditions, and validating gear modes
 │
-├── IVI.h/.cpp            # A placeholder class for future in-vehicle infotainment features
-│
 ├── Infor_car.txt         # Stores vehicle/user ID
 │
 └── safe_distance.txt     # Stores warning threshold values
